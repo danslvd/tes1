@@ -1,0 +1,25 @@
+server:
+  port: 8085
+
+app:
+  maven-home: ${MAVEN_HOME}
+  archetype:
+    group-id: com.demo1.archetypes
+    artifact-id: spring-batch-archetype
+    version: 1.0.0-SNAPSHOT
+    defaults:
+      java-version: "17"
+      spring-boot-version: "3.5.0"
+      spring-cloud-version: "2025.0.0"
+  github:
+    token: 
+    organization: demoorg1
+    api-url: https://api.github.com
+  security:
+    api-key: ${API_KEY:changeme}
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
